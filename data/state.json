@@ -495,7 +495,37 @@
     "github:1473610345": "2026-11-28",
     "github:1466566347": "2026-11-28",
     "github:1471229692": "2026-11-28",
-    "github:1469636353": "2026-11-28"
+    "github:1469636353": "2026-11-28",
+    "hackernews:50685105": "2026-11-29",
+    "hackernews:50684551": "2026-11-29",
+    "hackernews:50682897": "2026-11-29",
+    "hackernews:50682432": "2026-11-29",
+    "hackernews:50682132": "2026-11-29",
+    "hackernews:50681616": "2026-11-29",
+    "hackernews:50681407": "2026-11-29",
+    "hackernews:50680411": "2026-11-29",
+    "hackernews:50675517": "2026-11-29",
+    "hackernews:50685061": "2026-11-29",
+    "hackernews:50672702": "2026-11-29",
+    "hackernews:50687973": "2026-11-29",
+    "hackernews:50686688": "2026-11-29",
+    "hackernews:50686093": "2026-11-29",
+    "hackernews:50686078": "2026-11-29",
+    "hackernews:50685643": "2026-11-29",
+    "hackernews:50684792": "2026-11-29",
+    "hackernews:50684400": "2026-11-29",
+    "hackernews:50683972": "2026-11-29",
+    "hackernews:50682659": "2026-11-29",
+    "hackernews:50681509": "2026-11-29",
+    "hackernews:50679708": "2026-11-29",
+    "hackernews:50678901": "2026-11-29",
+    "github:1474398429": "2026-11-29",
+    "github:1474728969": "2026-11-29",
+    "github:1467276066": "2026-11-29",
+    "github:1476038686": "2026-11-29",
+    "github:1469696384": "2026-11-29",
+    "github:1472255682": "2026-11-29",
+    "github:1473495906": "2026-11-29"
   },
   "sent": [
     {
@@ -723,6 +753,43 @@
       "sources": [
         "https://github.com/convex/convex-backend-skill/issues/64",
         "https://github.com/caglarsu/ai-coders-library"
+      ]
+    },
+    {
+      "id": "2026-11-29-1",
+      "date": "2026-11-29",
+      "title": "Senų WordPress svetainių PHP atnaujinimas vietiniams verslams",
+      "category": "Web studijai",
+      "sources": [
+        "https://adamgreenough.net/blog/wordpress-php-versions/"
+      ]
+    },
+    {
+      "id": "2026-11-29-2",
+      "date": "2026-11-29",
+      "title": "Perkėlimas nuo Gmail „Send as“ prieš 2027 m. sausį",
+      "category": "Web studijai",
+      "sources": [
+        "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+      ]
+    },
+    {
+      "id": "2026-11-29-3",
+      "date": "2026-11-29",
+      "title": "Kasdienis LLM kokybės ir kvotų stebėjimas tavo promptams",
+      "category": "SaaS / produktas",
+      "sources": [
+        "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+        "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+      ]
+    },
+    {
+      "id": "2026-11-29-4",
+      "date": "2026-11-29",
+      "title": "Lietuviški vertikalūs reklaminiai vaizdo įrašai iš teksto",
+      "category": "AI / automatizacija",
+      "sources": [
+        "https://github.com/lumtekvn/lumreels"
       ]
     }
   ],
