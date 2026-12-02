@@ -584,7 +584,57 @@
     "github:1472770563": "2026-11-30",
     "github:1471018789": "2026-11-30",
     "github:1471498665": "2026-11-30",
-    "github:1476487449": "2026-11-30"
+    "github:1476487449": "2026-11-30",
+    "hackernews:50715415": "2026-12-02",
+    "hackernews:50713581": "2026-12-02",
+    "hackernews:50704595": "2026-12-02",
+    "hackernews:50701857": "2026-12-02",
+    "hackernews:50701582": "2026-12-02",
+    "hackernews:50699148": "2026-12-02",
+    "hackernews:50699112": "2026-12-02",
+    "hackernews:50716606": "2026-12-02",
+    "hackernews:50713247": "2026-12-02",
+    "hackernews:50722317": "2026-12-02",
+    "hackernews:50720975": "2026-12-02",
+    "hackernews:50720734": "2026-12-02",
+    "hackernews:50719485": "2026-12-02",
+    "hackernews:50718402": "2026-12-02",
+    "hackernews:50717648": "2026-12-02",
+    "hackernews:50717614": "2026-12-02",
+    "hackernews:50717444": "2026-12-02",
+    "hackernews:50717029": "2026-12-02",
+    "hackernews:50716305": "2026-12-02",
+    "hackernews:50715275": "2026-12-02",
+    "hackernews:50713737": "2026-12-02",
+    "hackernews:50713342": "2026-12-02",
+    "hackernews:50712143": "2026-12-02",
+    "hackernews:50710127": "2026-12-02",
+    "hackernews:50698717": "2026-12-02",
+    "hackernews:50695740": "2026-12-02",
+    "github:1473781940": "2026-12-02",
+    "github:1476749632": "2026-12-02",
+    "github:1477781781": "2026-12-02",
+    "github:1471739272": "2026-12-02",
+    "github:1475977492": "2026-12-02",
+    "github:1471479432": "2026-12-02",
+    "github:1477337745": "2026-12-02",
+    "github:1478347374": "2026-12-02",
+    "github:1477335451": "2026-12-02",
+    "github:1477324428": "2026-12-02",
+    "github:1474587510": "2026-12-02",
+    "github:1474592243": "2026-12-02",
+    "github:1474586754": "2026-12-02",
+    "github:1476592085": "2026-12-02",
+    "github:1475341340": "2026-12-02",
+    "github:1473778101": "2026-12-02",
+    "github:1478008136": "2026-12-02",
+    "github:1476343590": "2026-12-02",
+    "github:1477282462": "2026-12-02",
+    "github:1477611577": "2026-12-02",
+    "github:1474993291": "2026-12-02",
+    "github:1476948936": "2026-12-02",
+    "github:1471884204": "2026-12-02",
+    "github:1478409226": "2026-12-02"
   },
   "sent": [
     {
@@ -887,6 +937,24 @@
       "category": "SaaS / produktas",
       "sources": [
         "https://www.expressvpn.com/research/2billion-credentials-exposed"
+      ]
+    },
+    {
+      "id": "2026-12-02-1",
+      "date": "2026-12-02",
+      "title": "AI pokalbių robotų saugumo patikra Lietuvos įmonių svetainėse",
+      "category": "Web studijai",
+      "sources": [
+        "https://github.com/capture0x/redwitness"
+      ]
+    },
+    {
+      "id": "2026-12-02-2",
+      "date": "2026-12-02",
+      "title": "Prompt cache kainų skaičiuoklė pokalbių funkcijoms klientų projektuose",
+      "category": "AI / automatizacija",
+      "sources": [
+        "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
       ]
     }
   ],
