@@ -634,7 +634,56 @@
     "github:1474993291": "2026-12-02",
     "github:1476948936": "2026-12-02",
     "github:1471884204": "2026-12-02",
-    "github:1478409226": "2026-12-02"
+    "github:1478409226": "2026-12-02",
+    "hackernews:50735795": "2026-12-03",
+    "hackernews:50734761": "2026-12-03",
+    "hackernews:50733032": "2026-12-03",
+    "hackernews:50730725": "2026-12-03",
+    "hackernews:50730306": "2026-12-03",
+    "hackernews:50727375": "2026-12-03",
+    "hackernews:50724857": "2026-12-03",
+    "hackernews:50736332": "2026-12-03",
+    "hackernews:50734479": "2026-12-03",
+    "hackernews:50716605": "2026-12-03",
+    "hackernews:50740554": "2026-12-03",
+    "hackernews:50736864": "2026-12-03",
+    "hackernews:50736464": "2026-12-03",
+    "hackernews:50735572": "2026-12-03",
+    "hackernews:50734452": "2026-12-03",
+    "hackernews:50733838": "2026-12-03",
+    "hackernews:50733624": "2026-12-03",
+    "hackernews:50733552": "2026-12-03",
+    "hackernews:50733106": "2026-12-03",
+    "hackernews:50733083": "2026-12-03",
+    "hackernews:50732953": "2026-12-03",
+    "hackernews:50732864": "2026-12-03",
+    "hackernews:50732761": "2026-12-03",
+    "hackernews:50731512": "2026-12-03",
+    "hackernews:50731215": "2026-12-03",
+    "hackernews:50730738": "2026-12-03",
+    "hackernews:50730556": "2026-12-03",
+    "hackernews:50729675": "2026-12-03",
+    "hackernews:50719276": "2026-12-03",
+    "github:1481116531": "2026-12-03",
+    "github:1480095863": "2026-12-03",
+    "github:1479072299": "2026-12-03",
+    "github:1475119291": "2026-12-03",
+    "github:1475443911": "2026-12-03",
+    "github:1478613205": "2026-12-03",
+    "github:1474681810": "2026-12-03",
+    "github:1480385446": "2026-12-03",
+    "github:1481217308": "2026-12-03",
+    "github:1475380673": "2026-12-03",
+    "github:1475456117": "2026-12-03",
+    "github:1477515065": "2026-12-03",
+    "github:1472989442": "2026-12-03",
+    "github:1476840492": "2026-12-03",
+    "github:1473123148": "2026-12-03",
+    "github:1475116552": "2026-12-03",
+    "github:1474115161": "2026-12-03",
+    "github:1479331697": "2026-12-03",
+    "github:1472670001": "2026-12-03",
+    "github:1481344444": "2026-12-03"
   },
   "sent": [
     {
@@ -955,6 +1004,24 @@
       "category": "AI / automatizacija",
       "sources": [
         "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+      ]
+    },
+    {
+      "id": "2026-12-03-1",
+      "date": "2026-12-03",
+      "title": "Mėnesinis lietuviškas AI matomumo stebėjimas vietiniams verslams",
+      "category": "Web studijai",
+      "sources": [
+        "https://github.com/AlexjComeau/marmalade"
+      ]
+    },
+    {
+      "id": "2026-12-03-2",
+      "date": "2026-12-03",
+      "title": "WhatsApp/Messenger CRM su AI ir Montonio/Paysera apmokėjimais paslaugų verslams",
+      "category": "SaaS / produktas",
+      "sources": [
+        "https://github.com/matheusmongarde/zapflow"
       ]
     }
   ],
