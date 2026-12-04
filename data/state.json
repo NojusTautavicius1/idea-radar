@@ -683,7 +683,57 @@
     "github:1474115161": "2026-12-03",
     "github:1479331697": "2026-12-03",
     "github:1472670001": "2026-12-03",
-    "github:1481344444": "2026-12-03"
+    "github:1481344444": "2026-12-03",
+    "hackernews:50749041": "2026-12-04",
+    "hackernews:50747906": "2026-12-04",
+    "hackernews:50746660": "2026-12-04",
+    "hackernews:50746009": "2026-12-04",
+    "hackernews:50744619": "2026-12-04",
+    "hackernews:50742379": "2026-12-04",
+    "hackernews:50740889": "2026-12-04",
+    "hackernews:50756365": "2026-12-04",
+    "hackernews:50755448": "2026-12-04",
+    "hackernews:50754860": "2026-12-04",
+    "hackernews:50754549": "2026-12-04",
+    "hackernews:50753804": "2026-12-04",
+    "hackernews:50752861": "2026-12-04",
+    "hackernews:50751970": "2026-12-04",
+    "hackernews:50751763": "2026-12-04",
+    "hackernews:50751083": "2026-12-04",
+    "hackernews:50750293": "2026-12-04",
+    "hackernews:50750276": "2026-12-04",
+    "hackernews:50749376": "2026-12-04",
+    "hackernews:50749139": "2026-12-04",
+    "hackernews:50748433": "2026-12-04",
+    "hackernews:50748168": "2026-12-04",
+    "hackernews:50747624": "2026-12-04",
+    "hackernews:50747426": "2026-12-04",
+    "hackernews:50745164": "2026-12-04",
+    "hackernews:50744609": "2026-12-04",
+    "hackernews:50736311": "2026-12-04",
+    "hackernews:50736151": "2026-12-04",
+    "github:1482827524": "2026-12-04",
+    "github:1482827420": "2026-12-04",
+    "github:1482827639": "2026-12-04",
+    "github:1479105237": "2026-12-04",
+    "github:1482827475": "2026-12-04",
+    "github:1482827461": "2026-12-04",
+    "github:1480420841": "2026-12-04",
+    "github:1482595583": "2026-12-04",
+    "github:1480767215": "2026-12-04",
+    "github:1477761073": "2026-12-04",
+    "github:1482827528": "2026-12-04",
+    "github:1477613096": "2026-12-04",
+    "github:1478936988": "2026-12-04",
+    "github:1479343237": "2026-12-04",
+    "github:1476302776": "2026-12-04",
+    "github:1475704148": "2026-12-04",
+    "github:1474126030": "2026-12-04",
+    "github:1478380618": "2026-12-04",
+    "github:1476629953": "2026-12-04",
+    "github:1479797392": "2026-12-04",
+    "github:1480809666": "2026-12-04",
+    "github:1481309855": "2026-12-04"
   },
   "sent": [
     {
@@ -1022,6 +1072,34 @@
       "category": "SaaS / produktas",
       "sources": [
         "https://github.com/matheusmongarde/zapflow"
+      ]
+    },
+    {
+      "id": "2026-12-04-1",
+      "date": "2026-12-04",
+      "title": "Sodros ir JAR duomenimis praturtinta Lietuvos įmonių potencialių klientų lentelė",
+      "category": "SaaS / produktas",
+      "sources": [
+        "https://github.com/Codehagen/Table"
+      ]
+    },
+    {
+      "id": "2026-12-04-2",
+      "date": "2026-12-04",
+      "title": "Butų pasirinkimo svetainė ir Blender vizualizacijos NT plėtotojams",
+      "category": "Web studijai",
+      "sources": [
+        "https://github.com/QuantGeekDev/awesome-ai-archviz",
+        "https://github.com/EL4CTEO/rust-blender-mcp"
+      ]
+    },
+    {
+      "id": "2026-12-04-3",
+      "date": "2026-12-04",
+      "title": "Banko išrašas → individualios veiklos GPM ir Sodros skaičiavimas",
+      "category": "SaaS / produktas",
+      "sources": [
+        "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
       ]
     }
   ],
