@@ -733,7 +733,53 @@
     "github:1476629953": "2026-12-04",
     "github:1479797392": "2026-12-04",
     "github:1480809666": "2026-12-04",
-    "github:1481309855": "2026-12-04"
+    "github:1481309855": "2026-12-04",
+    "hackernews:50772972": "2026-12-05",
+    "hackernews:50766754": "2026-12-05",
+    "hackernews:50765469": "2026-12-05",
+    "hackernews:50763534": "2026-12-05",
+    "hackernews:50762625": "2026-12-05",
+    "hackernews:50760200": "2026-12-05",
+    "hackernews:50760079": "2026-12-05",
+    "hackernews:50755933": "2026-12-05",
+    "hackernews:50772179": "2026-12-05",
+    "hackernews:50772169": "2026-12-05",
+    "hackernews:50771319": "2026-12-05",
+    "hackernews:50770970": "2026-12-05",
+    "hackernews:50770896": "2026-12-05",
+    "hackernews:50770612": "2026-12-05",
+    "hackernews:50770393": "2026-12-05",
+    "hackernews:50770294": "2026-12-05",
+    "hackernews:50769342": "2026-12-05",
+    "hackernews:50769304": "2026-12-05",
+    "hackernews:50769052": "2026-12-05",
+    "hackernews:50768834": "2026-12-05",
+    "hackernews:50767789": "2026-12-05",
+    "hackernews:50767519": "2026-12-05",
+    "hackernews:50764475": "2026-12-05",
+    "hackernews:50764235": "2026-12-05",
+    "hackernews:50762585": "2026-12-05",
+    "hackernews:50762368": "2026-12-05",
+    "hackernews:50757517": "2026-12-05",
+    "github:1483664307": "2026-12-05",
+    "github:1484321849": "2026-12-05",
+    "github:1479164053": "2026-12-05",
+    "github:1478284147": "2026-12-05",
+    "github:1481865329": "2026-12-05",
+    "github:1483645702": "2026-12-05",
+    "github:1478582328": "2026-12-05",
+    "github:1478637015": "2026-12-05",
+    "github:1478321939": "2026-12-05",
+    "github:1478305590": "2026-12-05",
+    "github:1481279189": "2026-12-05",
+    "github:1481295516": "2026-12-05",
+    "github:1478293104": "2026-12-05",
+    "github:1481859987": "2026-12-05",
+    "github:1476881342": "2026-12-05",
+    "github:1479138524": "2026-12-05",
+    "github:1478305001": "2026-12-05",
+    "github:1479079290": "2026-12-05",
+    "github:1482944329": "2026-12-05"
   },
   "sent": [
     {
@@ -1100,6 +1146,34 @@
       "category": "SaaS / produktas",
       "sources": [
         "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
+      ]
+    },
+    {
+      "id": "2026-12-05-1",
+      "date": "2026-12-05",
+      "title": "Kasdienė viešųjų pirkimų santrauka Telegram'e mažoms įmonėms",
+      "category": "AI / automatizacija",
+      "sources": [
+        "https://github.com/Horace-Maxwell/factpack"
+      ]
+    },
+    {
+      "id": "2026-12-05-2",
+      "date": "2026-12-05",
+      "title": "Lietuviškų podcastų ir transliacijų iškarpos su subtitrais",
+      "category": "Web studijai",
+      "sources": [
+        "https://github.com/pddamq/ReelFlow",
+        "https://github.com/B3D-Makers/openfang-auto-clip"
+      ]
+    },
+    {
+      "id": "2026-12-05-3",
+      "date": "2026-12-05",
+      "title": "Automatiniai Blender produktų renderiai e. parduotuvėms",
+      "category": "SaaS / produktas",
+      "sources": [
+        "https://github.com/okimesem1983/blender-ai-mcp-addon"
       ]
     }
   ],
