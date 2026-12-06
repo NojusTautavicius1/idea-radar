@@ -779,7 +779,42 @@
     "github:1479138524": "2026-12-05",
     "github:1478305001": "2026-12-05",
     "github:1479079290": "2026-12-05",
-    "github:1482944329": "2026-12-05"
+    "github:1482944329": "2026-12-05",
+    "hackernews:50778122": "2026-12-06",
+    "hackernews:50776426": "2026-12-06",
+    "hackernews:50771404": "2026-12-06",
+    "hackernews:50780860": "2026-12-06",
+    "hackernews:50773852": "2026-12-06",
+    "hackernews:50763837": "2026-12-06",
+    "hackernews:50783703": "2026-12-06",
+    "hackernews:50781892": "2026-12-06",
+    "hackernews:50781605": "2026-12-06",
+    "hackernews:50781297": "2026-12-06",
+    "hackernews:50780836": "2026-12-06",
+    "hackernews:50780294": "2026-12-06",
+    "hackernews:50780204": "2026-12-06",
+    "hackernews:50780145": "2026-12-06",
+    "hackernews:50779630": "2026-12-06",
+    "hackernews:50779419": "2026-12-06",
+    "hackernews:50778976": "2026-12-06",
+    "hackernews:50778049": "2026-12-06",
+    "hackernews:50776982": "2026-12-06",
+    "hackernews:50776787": "2026-12-06",
+    "hackernews:50775795": "2026-12-06",
+    "hackernews:50775641": "2026-12-06",
+    "hackernews:50774578": "2026-12-06",
+    "github:1485412935": "2026-12-06",
+    "github:1477427167": "2026-12-06",
+    "github:1482624131": "2026-12-06",
+    "github:1479572407": "2026-12-06",
+    "github:1482813440": "2026-12-06",
+    "github:1485230039": "2026-12-06",
+    "github:1485230133": "2026-12-06",
+    "github:1485233043": "2026-12-06",
+    "github:1484164857": "2026-12-06",
+    "github:1479080430": "2026-12-06",
+    "github:1485159499": "2026-12-06",
+    "github:1484825616": "2026-12-06"
   },
   "sent": [
     {
@@ -1174,6 +1209,15 @@
       "category": "SaaS / produktas",
       "sources": [
         "https://github.com/okimesem1983/blender-ai-mcp-addon"
+      ]
+    },
+    {
+      "id": "2026-12-06-1",
+      "date": "2026-12-06",
+      "title": "SPF, DKIM ir DMARC sutvarkymas ir stebėjimas vietinių įmonių domenams",
+      "category": "Web studijai",
+      "sources": [
+        "https://dreamstation.systems/personal/dkimdebian.html"
       ]
     }
   ],
