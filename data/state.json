@@ -814,7 +814,37 @@
     "github:1484164857": "2026-12-06",
     "github:1479080430": "2026-12-06",
     "github:1485159499": "2026-12-06",
-    "github:1484825616": "2026-12-06"
+    "github:1484825616": "2026-12-06",
+    "hackernews:50795469": "2026-12-07",
+    "hackernews:50792969": "2026-12-07",
+    "hackernews:50788153": "2026-12-07",
+    "hackernews:50788058": "2026-12-07",
+    "hackernews:50785564": "2026-12-07",
+    "hackernews:50784033": "2026-12-07",
+    "hackernews:50783719": "2026-12-07",
+    "hackernews:50795410": "2026-12-07",
+    "hackernews:50796407": "2026-12-07",
+    "hackernews:50795676": "2026-12-07",
+    "hackernews:50795092": "2026-12-07",
+    "hackernews:50794287": "2026-12-07",
+    "hackernews:50794140": "2026-12-07",
+    "hackernews:50793983": "2026-12-07",
+    "hackernews:50793627": "2026-12-07",
+    "hackernews:50792971": "2026-12-07",
+    "hackernews:50792109": "2026-12-07",
+    "hackernews:50787397": "2026-12-07",
+    "github:1483717271": "2026-12-07",
+    "github:1482468210": "2026-12-07",
+    "github:1483042315": "2026-12-07",
+    "github:1485651011": "2026-12-07",
+    "github:1486392858": "2026-12-07",
+    "github:1485602974": "2026-12-07",
+    "github:1480406448": "2026-12-07",
+    "github:1482049523": "2026-12-07",
+    "github:1480724426": "2026-12-07",
+    "github:1480955049": "2026-12-07",
+    "github:1482841898": "2026-12-07",
+    "github:1480643791": "2026-12-07"
   },
   "sent": [
     {
@@ -1218,6 +1248,35 @@
       "category": "Web studijai",
       "sources": [
         "https://dreamstation.systems/personal/dkimdebian.html"
+      ]
+    },
+    {
+      "id": "2026-12-07-1",
+      "date": "2026-12-07",
+      "title": "TeamViewer pakeitimas savu nuotolinės prieigos sprendimu mažoms įmonėms",
+      "category": "Web studijai",
+      "sources": [
+        "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+        "https://github.com/LewisOrton/tailremote"
+      ]
+    },
+    {
+      "id": "2026-12-07-2",
+      "date": "2026-12-07",
+      "title": "Telefonu nufilmuoti 3D vaizdo turai sodyboms, kavinėms ir salėms",
+      "category": "Web studijai",
+      "sources": [
+        "https://github.com/michaelrubloff/splat-walkthrough",
+        "https://helsinki.catjam.fi/"
+      ]
+    },
+    {
+      "id": "2026-12-07-3",
+      "date": "2026-12-07",
+      "title": "Lietuviškų AI pokalbių robotų kalbos ir tono testavimas prieš paleidimą",
+      "category": "AI / automatizacija",
+      "sources": [
+        "https://github.com/Eas00000n/persona-loop"
       ]
     }
   ],
