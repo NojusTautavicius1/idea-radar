@@ -844,7 +844,45 @@
     "github:1480724426": "2026-12-07",
     "github:1480955049": "2026-12-07",
     "github:1482841898": "2026-12-07",
-    "github:1480643791": "2026-12-07"
+    "github:1480643791": "2026-12-07",
+    "hackernews:50807506": "2026-12-08",
+    "hackernews:50803342": "2026-12-08",
+    "hackernews:50802246": "2026-12-08",
+    "hackernews:50799160": "2026-12-08",
+    "hackernews:50798894": "2026-12-08",
+    "hackernews:50795896": "2026-12-08",
+    "hackernews:50789458": "2026-12-08",
+    "hackernews:50808749": "2026-12-08",
+    "hackernews:50808369": "2026-12-08",
+    "hackernews:50807868": "2026-12-08",
+    "hackernews:50805617": "2026-12-08",
+    "hackernews:50798828": "2026-12-08",
+    "hackernews:50798179": "2026-12-08",
+    "hackernews:50797973": "2026-12-08",
+    "hackernews:50796504": "2026-12-08",
+    "hackernews:50796130": "2026-12-08",
+    "hackernews:50810966": "2026-12-08",
+    "hackernews:50810194": "2026-12-08",
+    "hackernews:50809429": "2026-12-08",
+    "hackernews:50809372": "2026-12-08",
+    "hackernews:50809071": "2026-12-08",
+    "hackernews:50807594": "2026-12-08",
+    "hackernews:50807349": "2026-12-08",
+    "hackernews:50805459": "2026-12-08",
+    "hackernews:50803268": "2026-12-08",
+    "hackernews:50803168": "2026-12-08",
+    "hackernews:50802204": "2026-12-08",
+    "hackernews:50800677": "2026-12-08",
+    "github:1487294805": "2026-12-08",
+    "github:1482649308": "2026-12-08",
+    "github:1485631751": "2026-12-08",
+    "github:1479408820": "2026-12-08",
+    "github:1485816628": "2026-12-08",
+    "github:1485382582": "2026-12-08",
+    "github:1488346047": "2026-12-08",
+    "github:1485814461": "2026-12-08",
+    "github:1487278050": "2026-12-08",
+    "github:1486609802": "2026-12-08"
   },
   "sent": [
     {
@@ -1277,6 +1315,33 @@
       "category": "AI / automatizacija",
       "sources": [
         "https://github.com/Eas00000n/persona-loop"
+      ]
+    },
+    {
+      "id": "2026-12-08-1",
+      "date": "2026-12-08",
+      "title": "Automatinis įrašų siuntimas į WhatsApp kanalus ir Telegram vietiniams verslams",
+      "category": "AI / automatizacija",
+      "sources": [
+        "https://github.com/mocasus/relay-hub"
+      ]
+    },
+    {
+      "id": "2026-12-08-2",
+      "date": "2026-12-08",
+      "title": "Lietuviškų oficialių dokumentų rengimas ir patikra su AI (.docx)",
+      "category": "SaaS / produktas",
+      "sources": [
+        "https://github.com/yoorrard/hangeul-gosu"
+      ]
+    },
+    {
+      "id": "2026-12-08-3",
+      "date": "2026-12-08",
+      "title": "„Šįvakar gyvai“: muzikos radijas iš miesto koncertų afišų",
+      "category": "SaaS / produktas",
+      "sources": [
+        "https://www.whatupsf.com/"
       ]
     }
   ],
