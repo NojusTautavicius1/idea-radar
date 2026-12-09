@@ -882,7 +882,54 @@
     "github:1488346047": "2026-12-08",
     "github:1485814461": "2026-12-08",
     "github:1487278050": "2026-12-08",
-    "github:1486609802": "2026-12-08"
+    "github:1486609802": "2026-12-08",
+    "hackernews:50822726": "2026-12-09",
+    "hackernews:50820622": "2026-12-09",
+    "hackernews:50807502": "2026-12-09",
+    "hackernews:50807427": "2026-12-09",
+    "hackernews:50822944": "2026-12-09",
+    "hackernews:50820868": "2026-12-09",
+    "hackernews:50815622": "2026-12-09",
+    "hackernews:50826306": "2026-12-09",
+    "hackernews:50825765": "2026-12-09",
+    "hackernews:50825328": "2026-12-09",
+    "hackernews:50825254": "2026-12-09",
+    "hackernews:50823377": "2026-12-09",
+    "hackernews:50822639": "2026-12-09",
+    "hackernews:50821821": "2026-12-09",
+    "hackernews:50819142": "2026-12-09",
+    "hackernews:50818663": "2026-12-09",
+    "hackernews:50818230": "2026-12-09",
+    "hackernews:50818064": "2026-12-09",
+    "hackernews:50814242": "2026-12-09",
+    "hackernews:50813672": "2026-12-09",
+    "hackernews:50813095": "2026-12-09",
+    "hackernews:50812260": "2026-12-09",
+    "hackernews:50810899": "2026-12-09",
+    "hackernews:50806994": "2026-12-09",
+    "github:1483612983": "2026-12-09",
+    "github:1489917210": "2026-12-09",
+    "github:1489916291": "2026-12-09",
+    "github:1486269359": "2026-12-09",
+    "github:1489916338": "2026-12-09",
+    "github:1489916786": "2026-12-09",
+    "github:1489993014": "2026-12-09",
+    "github:1489987000": "2026-12-09",
+    "github:1490046745": "2026-12-09",
+    "github:1489980385": "2026-12-09",
+    "github:1481995051": "2026-12-09",
+    "github:1481816382": "2026-12-09",
+    "github:1481945962": "2026-12-09",
+    "github:1481168471": "2026-12-09",
+    "github:1489916727": "2026-12-09",
+    "github:1485672625": "2026-12-09",
+    "github:1483566517": "2026-12-09",
+    "github:1487674249": "2026-12-09",
+    "github:1487636930": "2026-12-09",
+    "github:1484599308": "2026-12-09",
+    "github:1486824926": "2026-12-09",
+    "github:1484615193": "2026-12-09",
+    "github:1489384247": "2026-12-09"
   },
   "sent": [
     {
@@ -1342,6 +1389,33 @@
       "category": "SaaS / produktas",
       "sources": [
         "https://www.whatupsf.com/"
+      ]
+    },
+    {
+      "id": "2026-12-09-1",
+      "date": "2026-12-09",
+      "title": "MCP jungtis, per kurią savininkas klausia savo svetainės duomenų",
+      "category": "AI / automatizacija",
+      "sources": [
+        "https://github.com/yourappspace/yourappspace-mcp"
+      ]
+    },
+    {
+      "id": "2026-12-09-2",
+      "date": "2026-12-09",
+      "title": "Kelių pašto dėžučių rūšiavimas ir atsakymų juodraščiai lietuviškai",
+      "category": "AI / automatizacija",
+      "sources": [
+        "https://github.com/riseandignite/minimail"
+      ]
+    },
+    {
+      "id": "2026-12-09-3",
+      "date": "2026-12-09",
+      "title": "Kinematografinės 3D pradžios sekcijos svetainėms iš vienos nuotraukos",
+      "category": "Web studijai",
+      "sources": [
+        "https://github.com/michaelheina/threejs-cinematic-skill-for-agents"
       ]
     }
   ],
