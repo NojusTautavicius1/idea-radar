@@ -929,7 +929,52 @@
     "github:1484599308": "2026-12-09",
     "github:1486824926": "2026-12-09",
     "github:1484615193": "2026-12-09",
-    "github:1489384247": "2026-12-09"
+    "github:1489384247": "2026-12-09",
+    "hackernews:50840628": "2026-12-10",
+    "hackernews:50837739": "2026-12-10",
+    "hackernews:50833907": "2026-12-10",
+    "hackernews:50831784": "2026-12-10",
+    "hackernews:50829555": "2026-12-10",
+    "hackernews:50823019": "2026-12-10",
+    "hackernews:50822260": "2026-12-10",
+    "hackernews:50840975": "2026-12-10",
+    "hackernews:50840177": "2026-12-10",
+    "hackernews:50839855": "2026-12-10",
+    "hackernews:50839323": "2026-12-10",
+    "hackernews:50835699": "2026-12-10",
+    "hackernews:50826155": "2026-12-10",
+    "hackernews:50843712": "2026-12-10",
+    "hackernews:50843521": "2026-12-10",
+    "hackernews:50843242": "2026-12-10",
+    "hackernews:50842801": "2026-12-10",
+    "hackernews:50842707": "2026-12-10",
+    "hackernews:50841026": "2026-12-10",
+    "hackernews:50838361": "2026-12-10",
+    "hackernews:50837516": "2026-12-10",
+    "hackernews:50837498": "2026-12-10",
+    "hackernews:50837118": "2026-12-10",
+    "hackernews:50836606": "2026-12-10",
+    "hackernews:50836021": "2026-12-10",
+    "hackernews:50821619": "2026-12-10",
+    "hackernews:50817238": "2026-12-10",
+    "github:1488545602": "2026-12-10",
+    "github:1488541806": "2026-12-10",
+    "github:1491559010": "2026-12-10",
+    "github:1488556554": "2026-12-10",
+    "github:1482494106": "2026-12-10",
+    "github:1489917005": "2026-12-10",
+    "github:1483272883": "2026-12-10",
+    "github:1483249643": "2026-12-10",
+    "github:1486654514": "2026-12-10",
+    "github:1483400791": "2026-12-10",
+    "github:1486678930": "2026-12-10",
+    "github:1486913305": "2026-12-10",
+    "github:1488080429": "2026-12-10",
+    "github:1481601469": "2026-12-10",
+    "github:1483798297": "2026-12-10",
+    "github:1488294234": "2026-12-10",
+    "github:1489865387": "2026-12-10",
+    "github:1490386021": "2026-12-10"
   },
   "sent": [
     {
@@ -1416,6 +1461,34 @@
       "category": "Web studijai",
       "sources": [
         "https://github.com/michaelheina/threejs-cinematic-skill-for-agents"
+      ]
+    },
+    {
+      "id": "2026-12-10-1",
+      "date": "2026-12-10",
+      "title": "Lietuviškas AI telefono atsakiklis paslaugų verslams",
+      "category": "AI / automatizacija",
+      "sources": [
+        "https://news.ycombinator.com/item?id=50840628",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      ]
+    },
+    {
+      "id": "2026-12-10-2",
+      "date": "2026-12-10",
+      "title": "Susirinkimo įrašas → lietuviškas protokolas .docx formatu",
+      "category": "SaaS / produktas",
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      ]
+    },
+    {
+      "id": "2026-12-10-3",
+      "date": "2026-12-10",
+      "title": "Lietuviškų adresų automatinis užpildymas ir tikrinimas e. parduotuvių krepšeliui",
+      "category": "Web studijai",
+      "sources": [
+        "https://github.com/marselnenaj/tachyon"
       ]
     }
   ],
