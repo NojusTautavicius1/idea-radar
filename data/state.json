@@ -1008,7 +1008,46 @@
     "github:1488084798": "2026-12-11",
     "github:1488826203": "2026-12-11",
     "github:1488265132": "2026-12-11",
-    "github:1487453834": "2026-12-11"
+    "github:1487453834": "2026-12-11",
+    "hackernews:50868786": "2026-12-12",
+    "hackernews:50868442": "2026-12-12",
+    "hackernews:50867755": "2026-12-12",
+    "hackernews:50865651": "2026-12-12",
+    "hackernews:50865101": "2026-12-12",
+    "hackernews:50864434": "2026-12-12",
+    "hackernews:50863119": "2026-12-12",
+    "hackernews:50862399": "2026-12-12",
+    "hackernews:50861666": "2026-12-12",
+    "hackernews:50852850": "2026-12-12",
+    "hackernews:50865757": "2026-12-12",
+    "hackernews:50864361": "2026-12-12",
+    "hackernews:50859956": "2026-12-12",
+    "hackernews:50852567": "2026-12-12",
+    "hackernews:50867875": "2026-12-12",
+    "hackernews:50867684": "2026-12-12",
+    "hackernews:50867581": "2026-12-12",
+    "hackernews:50867196": "2026-12-12",
+    "hackernews:50866224": "2026-12-12",
+    "hackernews:50864336": "2026-12-12",
+    "hackernews:50863065": "2026-12-12",
+    "hackernews:50862859": "2026-12-12",
+    "hackernews:50861500": "2026-12-12",
+    "hackernews:50854703": "2026-12-12",
+    "github:1485352195": "2026-12-12",
+    "github:1493205784": "2026-12-12",
+    "github:1491841987": "2026-12-12",
+    "github:1488191802": "2026-12-12",
+    "github:1491103699": "2026-12-12",
+    "github:1484983988": "2026-12-12",
+    "github:1490935990": "2026-12-12",
+    "github:1493468849": "2026-12-12",
+    "github:1487668332": "2026-12-12",
+    "github:1485579319": "2026-12-12",
+    "github:1492625397": "2026-12-12",
+    "github:1492042091": "2026-12-12",
+    "github:1487388348": "2026-12-12",
+    "github:1485432835": "2026-12-12",
+    "github:1492379376": "2026-12-12"
   },
   "sent": [
     {
@@ -1532,6 +1571,33 @@
       "category": "Web studijai",
       "sources": [
         "https://news.ycombinator.com/item?id=50855370"
+      ]
+    },
+    {
+      "id": "2026-12-12-1",
+      "date": "2026-12-12",
+      "title": "Sieninis ekranas iš senos planšetės kavinėms ir salonams",
+      "category": "Web studijai",
+      "sources": [
+        "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html"
+      ]
+    },
+    {
+      "id": "2026-12-12-2",
+      "date": "2026-12-12",
+      "title": "„Metų apžvalga“ animuotos kortelės e. parduotuvių pirkėjams",
+      "category": "SaaS / produktas",
+      "sources": [
+        "https://github.com/nikhils4/github-unwrapped"
+      ]
+    },
+    {
+      "id": "2026-12-12-3",
+      "date": "2026-12-12",
+      "title": "Projekcijų atvaizdavimas renginiams, pabėgimo kambariams ir restoranams",
+      "category": "Web studijai",
+      "sources": [
+        "https://github.com/McFredward/TableTop-Beamer"
       ]
     }
   ],
