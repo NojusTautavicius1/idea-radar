@@ -1047,7 +1047,43 @@
     "github:1492042091": "2026-12-12",
     "github:1487388348": "2026-12-12",
     "github:1485432835": "2026-12-12",
-    "github:1492379376": "2026-12-12"
+    "github:1492379376": "2026-12-12",
+    "hackernews:50868134": "2026-12-13",
+    "hackernews:50866957": "2026-12-13",
+    "hackernews:50865776": "2026-12-13",
+    "hackernews:50880426": "2026-12-13",
+    "hackernews:50879332": "2026-12-13",
+    "hackernews:50876719": "2026-12-13",
+    "hackernews:50876124": "2026-12-13",
+    "hackernews:50874373": "2026-12-13",
+    "hackernews:50872798": "2026-12-13",
+    "hackernews:50869932": "2026-12-13",
+    "hackernews:50866101": "2026-12-13",
+    "hackernews:50865535": "2026-12-13",
+    "hackernews:50879862": "2026-12-13",
+    "hackernews:50877748": "2026-12-13",
+    "hackernews:50876802": "2026-12-13",
+    "hackernews:50876782": "2026-12-13",
+    "hackernews:50876644": "2026-12-13",
+    "hackernews:50875702": "2026-12-13",
+    "hackernews:50875205": "2026-12-13",
+    "hackernews:50874752": "2026-12-13",
+    "hackernews:50873078": "2026-12-13",
+    "hackernews:50872883": "2026-12-13",
+    "hackernews:50870672": "2026-12-13",
+    "hackernews:50870018": "2026-12-13",
+    "hackernews:50869171": "2026-12-13",
+    "github:1491887366": "2026-12-13",
+    "github:1490733056": "2026-12-13",
+    "github:1492304675": "2026-12-13",
+    "github:1490586774": "2026-12-13",
+    "github:1490486597": "2026-12-13",
+    "github:1490952445": "2026-12-13",
+    "github:1485446134": "2026-12-13",
+    "github:1490463932": "2026-12-13",
+    "github:1494682431": "2026-12-13",
+    "github:1492266232": "2026-12-13",
+    "github:1490094159": "2026-12-13"
   },
   "sent": [
     {
@@ -1598,6 +1634,26 @@
       "category": "Web studijai",
       "sources": [
         "https://github.com/McFredward/TableTop-Beamer"
+      ]
+    },
+    {
+      "id": "2026-12-13-1",
+      "date": "2026-12-13",
+      "title": "Savaitiniai trumpi vertikalūs vaizdo įrašai iš e. parduotuvės prekių ir akcijų",
+      "category": "Web studijai",
+      "sources": [
+        "https://github.com/Sujals18/content-machine",
+        "https://github.com/OwariKunai/ai-clipping-generator"
+      ]
+    },
+    {
+      "id": "2026-12-13-2",
+      "date": "2026-12-13",
+      "title": "VPS paruošimas ir priežiūra klientų projektams su Telegram įspėjimais",
+      "category": "Web studijai",
+      "sources": [
+        "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+        "https://github.com/AlexHash847/kernix"
       ]
     }
   ],
