@@ -1083,7 +1083,56 @@
     "github:1490463932": "2026-12-13",
     "github:1494682431": "2026-12-13",
     "github:1492266232": "2026-12-13",
-    "github:1490094159": "2026-12-13"
+    "github:1490094159": "2026-12-13",
+    "hackernews:50896787": "2026-12-14",
+    "hackernews:50893397": "2026-12-14",
+    "hackernews:50891170": "2026-12-14",
+    "hackernews:50890206": "2026-12-14",
+    "hackernews:50889337": "2026-12-14",
+    "hackernews:50888820": "2026-12-14",
+    "hackernews:50885345": "2026-12-14",
+    "hackernews:50884028": "2026-12-14",
+    "hackernews:50890747": "2026-12-14",
+    "hackernews:50888795": "2026-12-14",
+    "hackernews:50883318": "2026-12-14",
+    "hackernews:50878976": "2026-12-14",
+    "hackernews:50896804": "2026-12-14",
+    "hackernews:50896194": "2026-12-14",
+    "hackernews:50895419": "2026-12-14",
+    "hackernews:50895210": "2026-12-14",
+    "hackernews:50895017": "2026-12-14",
+    "hackernews:50894740": "2026-12-14",
+    "hackernews:50894458": "2026-12-14",
+    "hackernews:50894248": "2026-12-14",
+    "hackernews:50893962": "2026-12-14",
+    "hackernews:50893491": "2026-12-14",
+    "hackernews:50893169": "2026-12-14",
+    "hackernews:50892628": "2026-12-14",
+    "hackernews:50892557": "2026-12-14",
+    "hackernews:50892409": "2026-12-14",
+    "hackernews:50891222": "2026-12-14",
+    "hackernews:50890140": "2026-12-14",
+    "hackernews:50889233": "2026-12-14",
+    "hackernews:50889013": "2026-12-14",
+    "hackernews:50888073": "2026-12-14",
+    "github:1487429308": "2026-12-14",
+    "github:1491093936": "2026-12-14",
+    "github:1486469274": "2026-12-14",
+    "github:1492770957": "2026-12-14",
+    "github:1493461274": "2026-12-14",
+    "github:1495419697": "2026-12-14",
+    "github:1496107539": "2026-12-14",
+    "github:1491116790": "2026-12-14",
+    "github:1491084352": "2026-12-14",
+    "github:1492302311": "2026-12-14",
+    "github:1492342390": "2026-12-14",
+    "github:1492314090": "2026-12-14",
+    "github:1492354925": "2026-12-14",
+    "github:1489794359": "2026-12-14",
+    "github:1486955419": "2026-12-14",
+    "github:1488916420": "2026-12-14",
+    "github:1492927714": "2026-12-14",
+    "github:1495341535": "2026-12-14"
   },
   "sent": [
     {
@@ -1654,6 +1703,36 @@
       "sources": [
         "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
         "https://github.com/AlexHash847/kernix"
+      ]
+    },
+    {
+      "id": "2026-12-14-1",
+      "date": "2026-12-14",
+      "title": "Automatiškai perfilmuojami programėlių demo vaizdo įrašai SaaS įmonėms",
+      "category": "Web studijai",
+      "sources": [
+        "https://github.com/gnawbit/tabretake",
+        "https://github.com/springwall/mini-game-video-skill"
+      ]
+    },
+    {
+      "id": "2026-12-14-2",
+      "date": "2026-12-14",
+      "title": "Vidinis įmonės žinių botas Teams/Telegram su vadovo patvirtinimu",
+      "category": "AI / automatizacija",
+      "sources": [
+        "https://github.com/corpdock-ai/corpdock"
+      ]
+    },
+    {
+      "id": "2026-12-14-3",
+      "date": "2026-12-14",
+      "title": "Sodybų ir mažų viešbučių paruošimas užsakymams per AI agentus",
+      "category": "Web studijai",
+      "sources": [
+        "https://github.com/Trip-com-Group/trip-deals-plugin",
+        "https://gemini.google/overview/agent/",
+        "https://github.com/victorcuscahua1974-afk/coregold-usdt-vcc-google-gemini-agent-for-business-workspace-billing-guide"
       ]
     }
   ],
