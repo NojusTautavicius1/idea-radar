@@ -1201,7 +1201,38 @@
     "github:1492630207": "2026-12-16",
     "github:1494771949": "2026-12-16",
     "github:1489992525": "2026-12-16",
-    "github:1491534657": "2026-12-16"
+    "github:1491534657": "2026-12-16",
+    "hackernews:50919111": "2026-12-16",
+    "hackernews:50916764": "2026-12-16",
+    "hackernews:50914988": "2026-12-16",
+    "hackernews:50914919": "2026-12-16",
+    "hackernews:50906318": "2026-12-16",
+    "hackernews:50914832": "2026-12-16",
+    "hackernews:50921547": "2026-12-16",
+    "hackernews:50920909": "2026-12-16",
+    "hackernews:50920167": "2026-12-16",
+    "hackernews:50919789": "2026-12-16",
+    "hackernews:50918608": "2026-12-16",
+    "hackernews:50918356": "2026-12-16",
+    "hackernews:50917420": "2026-12-16",
+    "hackernews:50917360": "2026-12-16",
+    "hackernews:50916849": "2026-12-16",
+    "hackernews:50915069": "2026-12-16",
+    "hackernews:50914594": "2026-12-16",
+    "hackernews:50914441": "2026-12-16",
+    "hackernews:50912733": "2026-12-16",
+    "github:1496612577": "2026-12-16",
+    "github:1498429244": "2026-12-16",
+    "github:1497426210": "2026-12-16",
+    "github:1492453618": "2026-12-16",
+    "github:1496377569": "2026-12-16",
+    "github:1496050093": "2026-12-16",
+    "github:1489181077": "2026-12-16",
+    "github:1498974460": "2026-12-16",
+    "github:1497378788": "2026-12-16",
+    "github:1499395745": "2026-12-16",
+    "github:1498377786": "2026-12-16",
+    "github:1494248835": "2026-12-16"
   },
   "sent": [
     {
@@ -1832,6 +1863,34 @@
       "category": "Web studijai",
       "sources": [
         "https://news.ycombinator.com/item?id=50910683"
+      ]
+    },
+    {
+      "id": "2026-12-16-1",
+      "date": "2026-12-16",
+      "title": "Senų vietinių svetainių saugumo skenavimas ir pataisymų priežiūra",
+      "category": "Web studijai",
+      "sources": [
+        "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+      ]
+    },
+    {
+      "id": "2026-12-16-2",
+      "date": "2026-12-16",
+      "title": "Įspėjimas apie suklastotus sąskaitų ir rekvizitų keitimo laiškus buhalterijai",
+      "category": "SaaS / produktas",
+      "sources": [
+        "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+        "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/"
+      ]
+    },
+    {
+      "id": "2026-12-16-3",
+      "date": "2026-12-16",
+      "title": "Medžiagų kiekių žiniaraštis iš DWG/DXF brėžinių mažiems statybininkams",
+      "category": "AI / automatizacija",
+      "sources": [
+        "https://github.com/daugf2527/maiyulao-cad"
       ]
     }
   ],
